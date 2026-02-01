@@ -1,0 +1,144 @@
+:root {
+  --bg: #051f20;
+  --surface: #0b2b26;
+  --surface-alt: #163832;
+  --accent: #235347;
+  --highlight: #8eb69b;
+  --text: #daf1de;
+  --button-bg: #daf1de;
+  --button-text: #051f20;
+
+  --radius-lg: 18px;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* entry animation */
+body { opacity: 0; animation: pageFadeIn 0.65s ease forwards 0.06s; }
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(6px); filter: blur(6px); }
+  to   { opacity: 1; transform: translateY(0); filter: blur(0); }
+} 
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: linear-gradient(180deg, var(--bg) 0%, rgba(5,31,32,0.9) 60%);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system;
+  overflow-x: hidden;
+}
+
+/* FUNDO ANIMADO */
+#bgCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -2;
+  pointer-events: none;
+}
+
+/* OVERLAY DE PROFUNDIDADE */
+.bg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.03), transparent 10%),
+              radial-gradient(circle at 80% 80%, rgba(255,255,255,0.02), transparent 14%);
+  pointer-events: none;
+}
+
+/* CONTAINER PADRÃO */
+.page-container {
+  padding: 80px 8%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* CARD GLASS */
+.glass-card {
+  background: linear-gradient(145deg, rgba(11,43,38,0.65), rgba(22,56,50,0.55));
+  border: 1px solid rgba(142,182,155,0.2);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+  backdrop-filter: blur(10px);
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-primary {
+  background: var(--button-bg);
+  color: var(--button-text);
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* DASHBOARD LAYOUT */
+
+.dash-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: var(--surface);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid rgba(218, 241, 222, 0.05);
+}
+
+.sidebar h2 {
+  color: var(--highlight);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar button {
+  background: transparent;
+  border: none;
+  color: var(--text);
+  padding: 12px;
+  border-radius: 8px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar button:hover {
+  background: var(--surface-alt);
+}
+
+.logout {
+  background: var(--button-bg) !important;
+  color: var(--button-text) !important;
+  font-weight: bold;
+}
+
+.dash-content {
+  flex: 1;
+  padding: 40px;
+}

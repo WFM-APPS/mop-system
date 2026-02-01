@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1769937440019",
+      "nome": "teste",
+      "email": "teste@gmail.com",
+      "senha": "$2a$10$aKaFwz2xAV6i9PE/px1iOe1wXpiIL4VJhNigYudw26tTJ.vFUzsj.",
+      "empresas": [
+        "empresa_a"
+      ],
+      "editor": true,
+      "admin": true
+    }
+  ],
+  "empresas": [
+    {
+      "id": "empresa_a",
+      "nome": "Empresa A"
+    }
+  ],
+  "processos": []
+}

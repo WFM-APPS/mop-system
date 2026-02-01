@@ -1,0 +1,73 @@
+.dashboard-home {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.loading {
+  font-size: 16px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+}
+
+.logout-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #d9534f;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.logout-btn:hover {
+  background-color: #c9302c;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.empresa-list {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.empresa-item {
+  padding: 8px 10px;
+  background-color: #f1f3f5;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.quick-actions {
+  margin-top: 10px;
+}
+
+.action-btn {
+  display: inline-block;
+  padding: 10px 14px;
+  background-color: #1e3c72;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.action-btn:hover {
+  background-color: #16325c;
+}
